@@ -29,5 +29,29 @@ Supports CRUD operations, JWT authentication, filtering, pagination, and automat
 
 ### 1. Clone project
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/AshuutoshVish/habot.git
 cd habot
+
+```
+### 2. Create and activate virtual environment
+```
+python -m venv venv
+source venv/bin/activate        # Linux / macOS
+venv\Scripts\activate           # Windows
+```
+
+### Install dependencies
+```
+pip install -r requirements.txt
+```
+
+### Run the application
+```
+uvicorn app.main:app --reload
+```
+
+### API Documentation / Swagger
+```
+http://127.0.0.1:8000/docs
+```
+
